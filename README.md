@@ -5,53 +5,62 @@
 
 <br>
 
-# P U N G G S
+# ⚡ P U N G G S
 
-### DEVELOPER • BACKEND ENGINEER
+### DIGITAL CREATOR / DEVELOPER
 
-*Building ideas into digital experiences.*
+<img src="https://img.shields.io/badge/NEON_BRUTALISM-9333EA?style=for-the-badge">
+<img src="https://img.shields.io/badge/STATUS-BUILDING-CCFF00?style=for-the-badge">
+
+**CODE. CREATE. INNOVATE.**
 
 </div>
 
 ---
 
-# ⚡ TECHNOLOGIES
+# 🟣 01 / TECHNOLOGIES
 
 <div align="center">
 
-### PROGRAMMING LANGUAGES
+### `PROGRAMMING LANGUAGES`
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,java,dart&theme=dark&perline=4" height="110">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,java,dart&theme=dark&perline=4">
 
-### FRAMEWORKS & RUNTIME
+<br><br>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,flutter&theme=dark&perline=5" height="110">
+### `FRAMEWORKS & RUNTIME`
 
-### DATABASE & TOOLS
+<img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,flutter&theme=dark&perline=5">
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,git,github,vscode,linux&theme=dark&perline=4" height="110">
+<br><br>
+
+### `DATABASE & TOOLS`
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,git,github,vscode,linux&theme=dark&perline=4">
 
 </div>
 
 ---
 
-# 👨‍💻 ABOUT ME
+# 🟡 02 / ABOUT ME
 
-Hello! I'm **Punggs**, a developer passionate about technology, website development, backend engineering, REST API, and automation.
+> **HELLO WORLD! I'M PUNGGS.**
 
-I enjoy creating digital projects, exploring new technologies, and building useful tools through programming.
+I'm a developer passionate about technology, backend engineering, website development, REST API, and automation.
 
-| INFORMATION | DETAILS |
+I enjoy turning ideas into digital products and continuously exploring new technologies.
+
+| CATEGORY | INFORMATION |
 |:---|:---|
-| Name | Punggs |
-| GitHub | @PunggsAio |
-| Focus | Backend Development |
-| Interests | Website, API, Automation |
-| Status | Learning & Building |
+| NAME | Punggs |
+| GITHUB | @PunggsAio |
+| FOCUS | Backend Development |
+| INTEREST | API / Website / Automation |
+| STATUS | Learning & Building |
 
 ---
 
-# 📊 GITHUB STATISTICS
+# 🔵 03 / GITHUB STATISTICS
 
 <div align="center">
 
@@ -69,7 +78,7 @@ I enjoy creating digital projects, exploring new technologies, and building usef
 
 ---
 
-# 🚀 MY PROJECTS
+# 🟢 04 / PROJECTS
 
 <div align="center">
 
@@ -77,26 +86,30 @@ I enjoy creating digital projects, exploring new technologies, and building usef
 <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=PunggsAio&repo=punggsaio&theme=midnight-purple&hide_border=true">
 </a>
 
+**MORE PROJECTS COMING SOON.**
+
 </div>
 
 ---
 
-# 📞 CONTACT
+# 🟣 05 / CONTACT
 
 <div align="center">
 
 <a href="https://wa.me/6282125774233">
-<img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white">
+<img src="https://img.shields.io/badge/WHATSAPP-CHAT_NOW-CCFF00?style=for-the-badge&logo=whatsapp&logoColor=black">
 </a>
 
+<br><br>
+
 <a href="https://t.me/CsPunggs">
-<img src="https://img.shields.io/badge/TELEGRAM-229ED9?style=for-the-badge&logo=telegram&logoColor=white">
+<img src="https://img.shields.io/badge/TELEGRAM-@CsPunggs-22D3EE?style=for-the-badge&logo=telegram&logoColor=black">
 </a>
 
 <br><br>
 
 <a href="https://whatsapp.com/channel/0029Vb8lz9L4o7qSgV3Y1c2G">
-<img src="https://img.shields.io/badge/OFFICIAL_CHANNEL-25D366?style=for-the-badge&logo=whatsapp&logoColor=white">
+<img src="https://img.shields.io/badge/WHATSAPP_CHANNEL-OFFICIAL-9333EA?style=for-the-badge&logo=whatsapp&logoColor=white">
 </a>
 
 </div>
@@ -107,8 +120,12 @@ I enjoy creating digital projects, exploring new technologies, and building usef
 
 <img src="https://komarev.com/ghpvc/?username=PunggsAio&label=PROFILE+VIEWS&color=9333EA&style=for-the-badge">
 
-### THANKS FOR VISITING MY PROFILE 💜
+<br><br>
 
-**KEEP LEARNING • KEEP BUILDING**
+# ⚡ STAY CREATIVE.
+
+### KEEP BUILDING. KEEP INNOVATING.
+
+**© 2026 PUNGGSAIO**
 
 </div>

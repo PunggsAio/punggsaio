@@ -1,9 +1,10 @@
 <div align="center">
 
-<video src="https://raw.githubusercontent.com/PunggsAio/punggs-cdn-data/main/uploads/mxr1lp7v-2b1b78-VID-20261217-WA0061.mp4" width="100%" autoplay loop muted playsinline></video>
+<video src="https://raw.githubusercontent.com/PunggsAio/punggs-cdn-data/main/uploads/mxr1lp7v-2b1b78-VID-20261217-WA0061.mp4" width="100%" controls loop playsinline></video>
 
 # IPUNGG
-### Developer | Builder
+
+[Animasi](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=500&lines=Developer+%7C+Builder;HTML+%2B+CSS+%2B+JavaScript;Node.js+%2B+REST+API;Bot+Otomatisasi)
 
 Merancang website, REST API, dan bot otomatisasi
 dengan performa tinggi dan sistem yang ringan.
@@ -18,8 +19,6 @@ dengan performa tinggi dan sistem yang ringan.
 | STATUS | Aktif & Berkarya |
 
 > Mengubah ide menjadi perangkat lunak fungsional melalui rekayasa pragmatis dan eksperimen berkelanjutan.
-
-Developer berusia 17 tahun dengan ambisi menjadi Senior Developer. Fokus pada backend yang bersih, website cepat, REST API berkinerja tinggi, serta utilitas developer yang ringan.
 
 ### ARSENAL & STACK
 

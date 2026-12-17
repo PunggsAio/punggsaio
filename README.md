@@ -1,125 +1,90 @@
+<div align="center"><img src="https://raw.githubusercontent.com/PunggsAio/punggsaio/main/assets/punggs-profile-intro.gif" width="100%" alt="PunggsAio Intro"><br> P U N G G S  A I O
 
-<div align="center">
+FULLSTACK DEVELOPER • BACKEND ENGINEER • AUTOMATION
 
-<img src="https://raw.githubusercontent.com/PunggsAio/PunggsAio/main/assets/punggs-profile-intro.gif" width="100%" alt="PunggsAio Introduction">
+<img src="https://img.shields.io/badge/DEVELOPER-PUNGGSAIO-9333EA?style=for-the-badge&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/BUILDING-THE_FUTURE-06B6D4?style=for-the-badge"><br><br>
 
-<br>
+""GitHub" (https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github)" (https://github.com/PunggsAio)
+""WhatsApp" (https://img.shields.io/badge/WHATSAPP-CONTACT-25D366?style=for-the-badge&logo=whatsapp)" (https://wa.me/6282125774233)
+""Telegram" (https://img.shields.io/badge/TELEGRAM-CONTACT-229ED9?style=for-the-badge&logo=telegram)" (https://t.me/CsPunggs)
 
-# 𝐏𝐔𝐍𝐆𝐆𝐒 𝐀𝐈𝐎
+<br>"Turning ideas into digital experiences through code, creativity, and innovation."
 
-### Developer • Backend Engineer • Automation Enthusiast
+</div>---
 
-<img src="https://img.shields.io/badge/PROFILE-PUNGGSAIO-9333EA?style=for-the-badge&logo=github&logoColor=white">
-<img src="https://img.shields.io/badge/STATUS-ACTIVE-22C55E?style=for-the-badge">
+## 👨‍💻 ABOUT ME
 
-[![GitHub](https://img.shields.io/badge/GitHub-PunggsAio-181717?style=for-the-badge&logo=github)](https://github.com/PunggsAio)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp)](https://wa.me/6282125774233)
-[![Telegram](https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/CsPunggs)
+Hello! I'm Punggs, a developer passionate about technology, software development, backend engineering, REST APIs, and automation.
 
-*"Mengubah ide menjadi karya digital melalui kode, kreativitas, dan inovasi."*
+I enjoy building digital products, developing useful tools, experimenting with new technologies, and turning ideas into functional projects.
 
-</div>
-
----
-
-## 👨‍💻 TENTANG SAYA
-
-Halo! Saya **Punggs**, seorang developer yang tertarik dengan dunia teknologi, pengembangan website, REST API, automasi, dan bot WhatsApp.
-
-Saya senang membangun berbagai proyek digital, mengeksplorasi teknologi baru, serta mengembangkan solusi yang praktis, efisien, dan bermanfaat.
-
-| Atribut | Detail |
-|:---|:---|
-| Nama | Punggs Xzvb|
-| Username | @PunggsAio |
-| Fokus | Backend Development |
-| Minat | REST API, Bot, Website |
-| Aktivitas | Learning & Building |
+PROFILE| INFORMATION
+Developer| Punggs
+Username| @PunggsAio
+Main Focus| Backend Development
+Interest| Web Development
+Specialization| REST API & Automation
+Current Status| Learning & Building
 
 ---
 
-## ⚡ TECH STACK
+## ⚡ TECHNOLOGIES & SKILLS
 
-<div align="center">
+<div align="center">💻 PROGRAMMING LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=js,nodejs,ts,html,css,php,python,java,dart,flutter,git,github,mongodb,mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,java,dart&theme=dark&perline=4" height="100"><br><br>
 
-</div>
+## 🚀 FRAMEWORKS & RUNTIME
 
----
+<img src="https://skillicons.dev/icons?i=nodejs,express,flutter,react,nextjs&theme=dark&perline=5" height="100"><br><br>
 
-## 📊 GITHUB STATISTICS
+## 🗄️ DATABASE & TOOLS
 
-<div align="center">
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,git,github,vscode,linux&theme=dark&perline=4" height="100"></div>---
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=PunggsAio&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true" />
+## 📊 GITHUB ANALYTICS
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PunggsAio&layout=compact&theme=midnight-purple&hide_border=true" />
+<div align="center"><img width="100%" src="https://github-readme-stats.vercel.app/api?username=PunggsAio&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github&include_all_commits=true"><br><br>
 
-<br>
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PunggsAio&layout=compact&theme=midnight-purple&hide_border=true&langs_count=10"><br><br>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=PunggsAio&theme=midnight-purple&hide_border=true" />
+<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=PunggsAio&theme=midnight-purple&hide_border=true"></div>---
 
-</div>
+## 🌌 CONTRIBUTION ACTIVITY
 
----
+<div align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PunggsAio&bg_color=0d1117&color=a78bfa&line=9333ea&point=ffffff&area=true&hide_border=true"></div>---
 
-## 🚀 MY PROJECTS
+## 🚀 FEATURED PROJECTS
 
-<div align="center">
+<div align="center"><a href="https://github.com/PunggsAio">
+<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=PunggsAio&repo=punggsaio&theme=midnight-purple&hide_border=true">
+</a><br>More projects coming soon!
 
-<a href="https://github.com/PunggsAio">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=PunggsAio&repo=Punggs-AI&theme=midnight-purple&hide_border=true">
-</a>
+</div>---
 
-</div>
+## 📡 CONNECT WITH ME
 
----
-
-## 📈 CONTRIBUTION GRAPH
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PunggsAio&theme=tokyo-night&hide_border=true" width="100%">
-
-</div>
-
----
-
-## 📞 HUBUNGI SAYA
-
-<div align="center">
+<div align="center">💬 WHATSAPP
 
 <a href="https://wa.me/6282125774233">
-<img src="https://img.shields.io/badge/WHATSAPP-6282125774233-25D366?style=for-the-badge&logo=whatsapp&logoColor=white">
-</a>
-
-<br><br>
+<img src="https://img.shields.io/badge/CHAT_WITH_ME-25D366?style=for-the-badge&logo=whatsapp&logoColor=white">
+</a>✈️ TELEGRAM
 
 <a href="https://t.me/CsPunggs">
-<img src="https://img.shields.io/badge/TELEGRAM-@CsPunggs-26A5E4?style=for-the-badge&logo=telegram&logoColor=white">
-</a>
-
-<br><br>
+<img src="https://img.shields.io/badge/@CsPunggs-229ED9?style=for-the-badge&logo=telegram&logoColor=white">
+</a>📢 OFFICIAL CHANNEL
 
 <a href="https://whatsapp.com/channel/0029Vb8lz9L4o7qSgV3Y1c2G">
-<img src="https://img.shields.io/badge/WHATSAPP_CHANNEL-OFFICIAL-25D366?style=for-the-badge&logo=whatsapp&logoColor=white">
-</a>
+<img src="https://img.shields.io/badge/JOIN_OFFICIAL_CHANNEL-25D366?style=for-the-badge&logo=whatsapp&logoColor=white">
+</a></div>---
 
-</div>
+<div align="center"><img src="https://komarev.com/ghpvc/?username=PunggsAio&label=PROFILE+VISITORS&color=9333EA&style=for-the-badge"><br><br>
 
----
+## THANKS FOR VISITING!
 
-<div align="center">
+KEEP LEARNING • KEEP BUILDING • KEEP INNOVATING
 
-### THANKS FOR VISITING MY PROFILE
-
-<img src="https://komarev.com/ghpvc/?username=PunggsAio&label=PROFILE%20VIEWS&color=9333EA&style=for-the-badge">
-
-<br><br>
-
-**KEEP LEARNING • KEEP BUILDING • KEEP INNOVATING**
-
-© 2026 PunggsAio
+<sub>© 2026 PunggsAio — All Rights Reserved.</sub>
 
 </div>

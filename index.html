@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IPUNGG - Developer</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #000; color: #fff; font-family: 'Segoe UI', sans-serif; }
+.video-box { position: relative; width: 100%; height: 100vh; overflow: hidden; }
+.video-box video { width: 100%; height: 100%; object-fit: cover; }
+.overlay { position: absolute; inset: 0; background: rgba(0,0,0,.65); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 20px; }
+h1 { font-size: 60px; letter-spacing: 5px; animation: goyang 1.5s infinite alternate; }
+@keyframes goyang { from { transform: scale(1); text-shadow: 0 0 10px cyan; } to { transform: scale(1.05); text-shadow: 0 0 30px cyan, 0 0 50px blue; } }
+.typing { font-size: 22px; color: #00e5ff; margin-top: 15px; min-height: 30px; border-right: 3px solid #00e5ff; padding-right: 5px; }
+.desc { margin-top: 20px; opacity: .8; max-width: 600px; line-height: 1.6; }
+
+/* SECTION BAWAH - INI YANG LU TANYA */
+.bawah { padding: 60px 20px; text-align: center; background: #050505; }
+.bawah h2 { font-size: 32px; margin-bottom: 10px; }
+.bawah p { opacity: .7; margin-bottom: 40px; }
+.cards { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; max-width: 1000px; margin: auto; }
+.card { width: 220px; background: #111; border: 1px solid #222; border-radius: 20px; padding: 25px 20px; text-align: left; animation: naik 3s infinite; transition: .3s; }
+.card:hover { transform: scale(1.05) !important; border-color: cyan; box-shadow: 0 0 25px rgba(0,229,255,.4); }
+.card:nth-child(1){ animation-delay: 0s; }
+.card:nth-child(2){ animation-delay: .4s; }
+.card:nth-child(3){ animation-delay: .8s; }
+.card:nth-child(4){ animation-delay: 1.2s; }
+@keyframes naik { 0%,100%{ transform: translateY(0); } 50%{ transform: translateY(-12px); } }
+.icon { font-size: 40px; margin-bottom: 12px; display: block; animation: puter 4s infinite; }
+@keyframes puter { 0%,100%{ transform: rotate(0); } 50%{ transform: rotate(8deg) scale(1.1); } }
+.card h3 { font-size: 20px; margin-bottom: 6px; }
+.card p { font-size: 13px; opacity: .7; line-height: 1.5; margin-bottom: 15px; }
+.bar-bg { height: 8px; background: #222; border-radius: 10px; overflow: hidden; }
+.bar { height: 100%; border-radius: 10px; animation: jalan 2s infinite alternate; }
+.html-bar { width: 90%; background: #ff6b35; }
+.css-bar { width: 85%; background: #2965f1; }
+.js-bar { width: 80%; background: #f7df1e; }
+.node-bar { width: 88%; background: #68a063; }
+@keyframes jalan { from { width: 20%; opacity: .5; } to { width: 90%; opacity: 1; } }
+.css-bar { animation-name: jalan2; }
+@keyframes jalan2 { from { width: 20%; } to { width: 85%; } }
+.js-bar { animation-name: jalan3; }
+@keyframes jalan3 { from { width: 20%; } to { width: 80%; } }
+.node-bar { animation-name: jalan4; }
+@keyframes jalan4 { from { width: 20%; } to { width: 88%; } }
+.persen { font-size: 12px; margin-top: 8px; color: #00e5ff; font-weight: bold; }
+.btns { margin-top: 30px; display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+.btns a { padding: 12px 22px; border-radius: 30px; background: #25D366; color: #000; text-decoration: none; font-weight: bold; }
+.btns a:nth-child(2){ background: #0088cc; color: #fff; }
+@media(max-width:600px){ h1{font-size:38px;} .typing{font-size:16px;} }
+</style>
+</head>
+<body>
+
+<div class="video-box">
+  <video src="https://raw.githubusercontent.com/PunggsAio/punggs-cdn-data/main/uploads/mxr1lp7v-2b1b78-VID-20261217-WA0061.mp4" autoplay loop muted playsinline></video>
+  <div class="overlay">
+    <h1>IPUNGG</h1>
+    <div class="typing" id="typing"></div>
+    <p class="desc">Merancang website, REST API, dan bot otomatisasi dengan performa tinggi dan sistem yang ringan.</p>
+    <div class="btns">
+      <a href="https://wa.me/6282125774233">WhatsApp</a>
+      <a href="https://t.me/CsPunggs">Telegram</a>
+    </div>
+    <p style="margin-top:20px;opacity:.6;font-size:13px;">↓ SCROLL KE BAWAH ↓</p>
+  </div>
+</div>
+
+<!-- BAGIAN BAWAH -->
+<div class="bawah">
+  <h2>ARSENAL & STACK</h2>
+  <p>Semua kartu di bawah ini animasi, bar nya jalan sendiri</p>
+  <div class="cards">
+    <div class="card">
+      <span class="icon">🌐</span>
+      <h3 style="color:#ff6b35;">HTML</h3>
+      <p>Struktur website yang rapi, semantik & cepat.</p>
+      <div class="bar-bg"><div class="bar html-bar"></div></div>
+      <div class="persen">90% - EXPERT</div>
+    </div>
+    <div class="card">
+      <span class="icon">🎨</span>
+      <h3 style="color:#2965f1;">CSS</h3>
+      <p>Animasi, layout, glow, responsive di semua HP.</p>
+      <div class="bar-bg"><div class="bar css-bar"></div></div>
+      <div class="persen">85% - ADVANCED</div>
+    </div>
+    <div class="card">
+      <span class="icon">⚡</span>
+      <h3 style="color:#f7df1e;">JavaScript</h3>
+      <p>Typing effect, interaksi, logika & API.</p>
+      <div class="bar-bg"><div class="bar js-bar"></div></div>
+      <div class="persen">80% - ADVANCED</div>
+    </div>
+    <div class="card">
+      <span class="icon">🟢</span>
+      <h3 style="color:#68a063;">Node.js</h3>
+      <p>Backend, REST API, bot WhatsApp & Telegram.</p>
+      <div class="bar-bg"><div class="bar node-bar"></div></div>
+      <div class="persen">88% - EXPERT</div>
+    </div>
+  </div>
+</div>
+
+<script>
+const texts = ["Developer | Builder","HTML + CSS + JavaScript","Node.js + REST API","Bot Otomatisasi","17 Tahun - Target Senior Developer"];
+let i = 0, j = 0, hapus = false;
+const el = document.getElementById("typing");
+function ketik(){
+  let cur = texts[i];
+  if(!hapus){ j++; el.textContent = cur.slice(0,j); if(j==cur.length){ hapus=true; setTimeout(ketik,1500); return; } }
+  else { j--; el.textContent = cur.slice(0,j); if(j==0){ hapus=false; i=(i+1)%texts.length; } }
+  setTimeout(ketik, hapus?30:80);
+}
+ketik();
+</script>
+</body>
+</html>

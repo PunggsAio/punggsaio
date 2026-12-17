@@ -1,14 +1,20 @@
 
 <div align="center">
 
-<img src="assets/punggs-profile-intro.gif" width="100%" />
+<img src="https://raw.githubusercontent.com/PunggsAio/PunggsAio/main/assets/punggs-profile-intro.gif" width="100%" alt="PunggsAio Introduction">
+
+<br>
 
 # 𝐏𝐔𝐍𝐆𝐆𝐒 𝐀𝐈𝐎
+
 ### Developer • Backend Engineer • Automation Enthusiast
 
-[![GitHub](https://img.shields.io/badge/GitHub-PunggsAio-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PunggsAio)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6282125774233)
-[![Telegram](https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/CsPunggs)
+<img src="https://img.shields.io/badge/PROFILE-PUNGGSAIO-9333EA?style=for-the-badge&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/STATUS-ACTIVE-22C55E?style=for-the-badge">
+
+[![GitHub](https://img.shields.io/badge/GitHub-PunggsAio-181717?style=for-the-badge&logo=github)](https://github.com/PunggsAio)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp)](https://wa.me/6282125774233)
+[![Telegram](https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/CsPunggs)
 
 *"Mengubah ide menjadi karya digital melalui kode, kreativitas, dan inovasi."*
 
@@ -20,15 +26,17 @@
 
 Halo! Saya **Punggs**, seorang developer yang tertarik dengan dunia teknologi, pengembangan website, REST API, automasi, dan bot WhatsApp.
 
-Saya senang membangun berbagai proyek digital, mengeksplorasi teknologi baru, serta mengembangkan solusi yang praktis dan efisien.
+Saya senang membangun berbagai proyek digital, mengeksplorasi teknologi baru, serta mengembangkan solusi yang praktis, efisien, dan bermanfaat.
 
 | Atribut | Detail |
-|---|---|
+|:---|:---|
 | Nama | Punggs |
-| GitHub | @PunggsAio |
+| Username | @PunggsAio |
 | Fokus | Backend Development |
-| Minat | API, Bot, Website, Automation |
-| Status | Learning & Building |
+| Minat | REST API, Bot, Website |
+| Aktivitas | Learning & Building |
+
+---
 
 ## ⚡ TECH STACK
 
@@ -38,6 +46,8 @@ Saya senang membangun berbagai proyek digital, mengeksplorasi teknologi baru, se
 
 </div>
 
+---
+
 ## 📊 GITHUB STATISTICS
 
 <div align="center">
@@ -46,32 +56,55 @@ Saya senang membangun berbagai proyek digital, mengeksplorasi teknologi baru, se
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PunggsAio&layout=compact&theme=midnight-purple&hide_border=true" />
 
+<br>
+
 <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=PunggsAio&theme=midnight-purple&hide_border=true" />
 
 </div>
 
-## 🚀 PROJECTS
+---
+
+## 🚀 MY PROJECTS
 
 <div align="center">
 
-| Project | Description |
-|---|---|
-| Punggs AI | AI Assistant Project |
-| Punggs CDN | File Hosting & CDN |
-| Punggs Apps | Digital Products Platform |
-| Punggs Store | Online Store Project |
+<a href="https://github.com/PunggsAio">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=PunggsAio&repo=Punggs-AI&theme=midnight-purple&hide_border=true">
+</a>
 
 </div>
+
+---
+
+## 📈 CONTRIBUTION GRAPH
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=PunggsAio&theme=tokyo-night&hide_border=true" width="100%">
+
+</div>
+
+---
 
 ## 📞 HUBUNGI SAYA
 
 <div align="center">
 
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-6282125774233-25D366?style=for-the-badge&logo=whatsapp)](https://wa.me/6282125774233)
+<a href="https://wa.me/6282125774233">
+<img src="https://img.shields.io/badge/WHATSAPP-6282125774233-25D366?style=for-the-badge&logo=whatsapp&logoColor=white">
+</a>
 
-[![Telegram](https://img.shields.io/badge/Telegram-@CsPunggs-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/CsPunggs)
+<br><br>
 
-[![WhatsApp Channel](https://img.shields.io/badge/WhatsApp-Saluran_Official-25D366?style=for-the-badge&logo=whatsapp)](https://whatsapp.com/channel/0029Vb8lz9L4o7qSgV3Y1c2G)
+<a href="https://t.me/CsPunggs">
+<img src="https://img.shields.io/badge/TELEGRAM-@CsPunggs-26A5E4?style=for-the-badge&logo=telegram&logoColor=white">
+</a>
+
+<br><br>
+
+<a href="https://whatsapp.com/channel/0029Vb8lz9L4o7qSgV3Y1c2G">
+<img src="https://img.shields.io/badge/WHATSAPP_CHANNEL-OFFICIAL-25D366?style=for-the-badge&logo=whatsapp&logoColor=white">
+</a>
 
 </div>
 
@@ -79,10 +112,14 @@ Saya senang membangun berbagai proyek digital, mengeksplorasi teknologi baru, se
 
 <div align="center">
 
-### ✨ THANKS FOR VISITING MY PROFILE
+### 💜 THANKS FOR VISITING MY PROFILE
 
-<img src="https://komarev.com/ghpvc/?username=PunggsAio&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=PunggsAio&label=PROFILE%20VIEWS&color=9333EA&style=for-the-badge">
 
-**© PunggsAio — Keep Learning, Keep Building.**
+<br><br>
+
+**KEEP LEARNING • KEEP BUILDING • KEEP INNOVATING**
+
+© 2026 PunggsAio
 
 </div>

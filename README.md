@@ -1,131 +1,68 @@
+<div align="center"><img src="https://raw.githubusercontent.com/PunggsAio/punggsaio/main/assets/punggs-profile-intro.gif" width="100%">P U N G G S
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/PunggsAio/punggsaio/main/assets/punggs-profile-intro.gif" width="100%">
-
-<br>
-
-# ⚡ P U N G G S
-
-### DIGITAL CREATOR / DEVELOPER
+DIGITAL CREATOR / DEVELOPER
 
 <img src="https://img.shields.io/badge/NEON_BRUTALISM-9333EA?style=for-the-badge">
-<img src="https://img.shields.io/badge/STATUS-BUILDING-CCFF00?style=for-the-badge">
+<img src="https://img.shields.io/badge/CREATIVE_MODE-EAFF00?style=for-the-badge">
+<img src="https://img.shields.io/badge/ALWAYS_BUILDING-22D3EE?style=for-the-badge">BUILDING IDEAS INTO DIGITAL EXPERIENCES.
 
-**CODE. CREATE. INNOVATE.**
+</div>---
 
-</div>
+01 — TECHNOLOGIES
 
----
+TOOLS I USE TO BUILD AND CREATE
 
-# 🟣 01 / TECHNOLOGIES
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,php,python,dart,flutter,react,git,github&theme=dark&perline=4">---
 
-<div align="center">
+02 — ABOUT ME
 
-### `PROGRAMMING LANGUAGES`
+INDEPENDENT DEVELOPER. DIGITAL CREATOR. CONTINUOUS LEARNER.
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,java,dart&theme=dark&perline=4">
+I'm Punggs, a developer focused on building digital products, web applications, automation systems, and creative technology projects.
 
-<br><br>
+I enjoy turning ideas into functional products, experimenting with new technologies, and developing solutions that are useful, efficient, and easy to use.
 
-### `FRAMEWORKS & RUNTIME`
+CURRENT FOCUS
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,flutter&theme=dark&perline=5">
+- Developing web applications and digital platforms.
+- Building automation tools and WhatsApp bot systems.
+- Exploring artificial intelligence and API integrations.
+- Creating projects with modern interfaces and practical functionality.
+- Learning, experimenting, and improving through every build.
 
-<br><br>
+MY PRINCIPLE
 
-### `DATABASE & TOOLS`
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,git,github,vscode,linux&theme=dark&perline=4">
-
-</div>
-
----
-
-# 🟡 02 / ABOUT ME
-
-> **HELLO WORLD! I'M PUNGGS.**
-
-I'm a developer passionate about technology, backend engineering, website development, REST API, and automation.
-
-I enjoy turning ideas into digital products and continuously exploring new technologies.
-
-| CATEGORY | INFORMATION |
-|:---|:---|
-| NAME | Punggs |
-| GITHUB | @PunggsAio |
-| FOCUS | Backend Development |
-| INTEREST | API / Website / Automation |
-| STATUS | Learning & Building |
+"THINK DIFFERENTLY. BUILD CONSISTENTLY. KEEP IMPROVING."
 
 ---
 
-# 🔵 03 / GITHUB STATISTICS
+03 — GITHUB STATISTICS
 
-<div align="center">
+ACTIVITY / CONTRIBUTIONS / DEVELOPMENT
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=PunggsAio&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github">
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=PunggsAio&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github"><img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PunggsAio&layout=compact&theme=midnight-purple&hide_border=true&langs_count=10"><img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=PunggsAio&theme=midnight-purple&hide_border=true"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PunggsAio&bg_color=0d1117&color=a78bfa&line=9333ea&point=eaff00&area=true&hide_border=true">---
 
-<br><br>
+04 — PROJECTS
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PunggsAio&layout=compact&theme=midnight-purple&hide_border=true&langs_count=10">
+SELECTED WORKS / EXPERIMENTAL BUILDS
 
-<br><br>
-
-<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=PunggsAio&theme=midnight-purple&hide_border=true">
-
-</div>
-
----
-
-# 🟢 04 / PROJECTS
-
-<div align="center">
-
-<a href="https://github.com/PunggsAio">
+<div align="center"><a href="https://github.com/PunggsAio">
 <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=PunggsAio&repo=punggsaio&theme=midnight-purple&hide_border=true">
-</a>
+</a></div>---
 
-**MORE PROJECTS COMING SOON.**
+05 — CONTACT
 
-</div>
+LET'S CONNECT AND BUILD SOMETHING.
 
----
-
-# 🟣 05 / CONTACT
-
-<div align="center">
-
-<a href="https://wa.me/6282125774233">
-<img src="https://img.shields.io/badge/WHATSAPP-CHAT_NOW-CCFF00?style=for-the-badge&logo=whatsapp&logoColor=black">
-</a>
-
-<br><br>
-
-<a href="https://t.me/CsPunggs">
-<img src="https://img.shields.io/badge/TELEGRAM-@CsPunggs-22D3EE?style=for-the-badge&logo=telegram&logoColor=black">
-</a>
-
-<br><br>
-
-<a href="https://whatsapp.com/channel/0029Vb8lz9L4o7qSgV3Y1c2G">
-<img src="https://img.shields.io/badge/WHATSAPP_CHANNEL-OFFICIAL-9333EA?style=for-the-badge&logo=whatsapp&logoColor=white">
-</a>
-
-</div>
+PLATFORM| CONTACT
+WHATSAPP| "6282125774233" (https://wa.me/6282125774233)
+TELEGRAM| "@CsPunggs" (https://t.me/CsPunggs)
+WHATSAPP CHANNEL| "OFFICIAL CHANNEL" (https://whatsapp.com/channel/0029Vb8lz9L4o7qSgV3Y1c2G)
 
 ---
 
-<div align="center">
+<div align="center"><img src="https://komarev.com/ghpvc/?username=PunggsAio&label=PROFILE+VIEWS&color=9333EA&style=for-the-badge">PUNGGS — DESIGNED TO CREATE. BUILT TO EVOLVE.
 
-<img src="https://komarev.com/ghpvc/?username=PunggsAio&label=PROFILE+VIEWS&color=9333EA&style=for-the-badge">
-
-<br><br>
-
-# ⚡ STAY CREATIVE.
-
-### KEEP BUILDING. KEEP INNOVATING.
-
-**© 2026 PUNGGSAIO**
+<sub>© PUNGGS / ALL RIGHTS RESERVED.</sub>
 
 </div>
